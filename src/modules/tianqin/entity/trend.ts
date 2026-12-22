@@ -1,3 +1,4 @@
+/* eslint-disable prettier/prettier */
 import { BaseEntity } from '../../base/entity/base';
 import { Column, Entity } from 'typeorm';
 
@@ -27,13 +28,7 @@ export class TianqinTrendEntity extends BaseEntity {
   @Column({ comment: '主力合约名称', nullable: true })
   contractName: string;
 
-  @Column({
-    comment: '当前价格',
-    type: 'decimal',
-    precision: 12,
-    scale: 2,
-    nullable: true,
-  })
+  @Column({ comment: '当前价格', type: 'decimal', precision: 12, scale: 2, nullable: true })
   price: number;
 
   @Column({ comment: '趋势方向', nullable: true })
@@ -42,13 +37,7 @@ export class TianqinTrendEntity extends BaseEntity {
   @Column({ comment: '当前状态', nullable: true })
   trendState: string;
 
-  @Column({
-    comment: '趋势强度',
-    type: 'decimal',
-    precision: 5,
-    scale: 1,
-    nullable: true,
-  })
+  @Column({ comment: '趋势强度', type: 'decimal', precision: 5, scale: 1, nullable: true })
   trendStrength: number;
 
   @Column({ comment: '操作建议', nullable: true })

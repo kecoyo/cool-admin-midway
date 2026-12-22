@@ -1,3 +1,4 @@
+/* eslint-disable prettier/prettier */
 import { BaseEntity } from '../../base/entity/base';
 import { Column, Entity } from 'typeorm';
 
@@ -27,13 +28,7 @@ export class TianqinDataEntity extends BaseEntity {
   @Column({ comment: '主力合约名称', nullable: true })
   contractName: string;
 
-  @Column({
-    comment: '当前价格',
-    type: 'decimal',
-    precision: 12,
-    scale: 2,
-    nullable: true,
-  })
+  @Column({ comment: '当前价格', type: 'decimal', precision: 12, scale: 2, nullable: true })
   price: number;
 
   @Column({ comment: '周趋势方向', nullable: true })
@@ -45,13 +40,7 @@ export class TianqinDataEntity extends BaseEntity {
   @Column({ comment: '周KDJ信号', nullable: true })
   weekKdjSignal: string;
 
-  @Column({
-    comment: '周KDJ值',
-    type: 'decimal',
-    precision: 10,
-    scale: 2,
-    nullable: true,
-  })
+  @Column({ comment: '周KDJ值', type: 'decimal', precision: 10, scale: 2, nullable: true })
   weekKdjValue: number;
 
   @Column({ comment: '日趋势方向', nullable: true })
@@ -63,25 +52,13 @@ export class TianqinDataEntity extends BaseEntity {
   @Column({ comment: '日KDJ信号', nullable: true })
   dayKdjSignal: string;
 
-  @Column({
-    comment: '日KDJ值',
-    type: 'decimal',
-    precision: 10,
-    scale: 2,
-    nullable: true,
-  })
+  @Column({ comment: '日KDJ值', type: 'decimal', precision: 10, scale: 2, nullable: true })
   dayKdjValue: number;
 
   @Column({ comment: '小时趋势方向', nullable: true })
   hourTrendDirection: string;
 
-  @Column({
-    comment: '小时CCI值',
-    type: 'decimal',
-    precision: 10,
-    scale: 2,
-    nullable: true,
-  })
+  @Column({ comment: '小时CCI值', type: 'decimal', precision: 10, scale: 2, nullable: true })
   hourCciValue: number;
 
   @Column({ comment: '交易设置', type: 'text', nullable: true })

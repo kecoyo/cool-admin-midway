@@ -5,7 +5,6 @@ import * as entity2 from './modules/user/entity/address';
 import * as entity3 from './modules/tianqin/entity/trend';
 import * as entity4 from './modules/tianqin/entity/note';
 import * as entity5 from './modules/tianqin/entity/data';
-import * as entity6 from './modules/tianqin/entity/calendar';
 import * as entity7 from './modules/task/entity/log';
 import * as entity8 from './modules/task/entity/info';
 import * as entity9 from './modules/space/entity/type';
@@ -33,7 +32,6 @@ export const entities = [
   ...Object.values(entity3),
   ...Object.values(entity4),
   ...Object.values(entity5),
-  ...Object.values(entity6),
   ...Object.values(entity7),
   ...Object.values(entity8),
   ...Object.values(entity9),

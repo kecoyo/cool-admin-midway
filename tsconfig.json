@@ -15,6 +15,7 @@
     "pretty": true,
     "declaration": false,
     "noImplicitAny": false,
+    "strictNullChecks": false,
     "typeRoots": [
       "typings",
       "./node_modules/@types",
