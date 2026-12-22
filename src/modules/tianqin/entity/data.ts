@@ -40,8 +40,14 @@ export class TianqinDataEntity extends BaseEntity {
   @Column({ comment: '周KDJ信号', nullable: true })
   weekKdjSignal: string;
 
-  @Column({ comment: '周KDJ值', type: 'decimal', precision: 10, scale: 2, nullable: true })
-  weekKdjValue: number;
+  @Column({ comment: '周KDJ-K值', type: 'decimal', precision: 10, scale: 2, nullable: true })
+  weekKdjKValue: number;
+
+  @Column({ comment: '周KDJ-D值', type: 'decimal', precision: 10, scale: 2, nullable: true })
+  weekKdjDValue: number;
+
+  @Column({ comment: '周KDJ-J值', type: 'decimal', precision: 10, scale: 2, nullable: true })
+  weekKdjJValue: number;
 
   @Column({ comment: '日趋势方向', nullable: true })
   dayTrendDirection: string;
@@ -52,8 +58,17 @@ export class TianqinDataEntity extends BaseEntity {
   @Column({ comment: '日KDJ信号', nullable: true })
   dayKdjSignal: string;
 
-  @Column({ comment: '日KDJ值', type: 'decimal', precision: 10, scale: 2, nullable: true })
-  dayKdjValue: number;
+  @Column({ comment: '日KDJ-K值', type: 'decimal', precision: 10, scale: 2, nullable: true })
+  dayKdjKValue: number;
+
+  @Column({ comment: '日KDJ-D值', type: 'decimal', precision: 10, scale: 2, nullable: true })
+  dayKdjDValue: number;
+
+  @Column({ comment: '日KDJ-J值', type: 'decimal', precision: 10, scale: 2, nullable: true })
+  dayKdjJValue: number;
+
+  @Column({ comment: '日CCI值', type: 'decimal', precision: 10, scale: 2, nullable: true })
+  dayCciValue: number;
 
   @Column({ comment: '小时趋势方向', nullable: true })
   hourTrendDirection: string;
