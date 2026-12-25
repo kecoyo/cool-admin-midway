@@ -37,6 +37,9 @@ export class TianqinDataEntity extends BaseEntity {
   @Column({ comment: '周当前状态', nullable: true })
   weekTrendState: string;
 
+  @Column({ comment: '周趋势方向2', nullable: true })
+  weekTrendDirection2: string;
+
   @Column({ comment: '周KDJ信号', nullable: true })
   weekKdjSignal: string;
 
@@ -54,6 +57,9 @@ export class TianqinDataEntity extends BaseEntity {
 
   @Column({ comment: '日当前状态', nullable: true })
   dayTrendState: string;
+
+  @Column({ comment: '日趋势方向2', nullable: true })
+  dayTrendDirection2: string;
 
   @Column({ comment: '日KDJ信号', nullable: true })
   dayKdjSignal: string;
