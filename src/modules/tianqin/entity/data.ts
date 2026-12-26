@@ -76,6 +76,9 @@ export class TianqinDataEntity extends BaseEntity {
   @Column({ comment: '日CCI值', type: 'decimal', precision: 10, scale: 2, nullable: true })
   dayCciValue: number;
 
+  @Column({ comment: '日RSI值', type: 'decimal', precision: 10, scale: 2, nullable: true })
+  dayRsiValue: number;
+
   @Column({ comment: '小时趋势方向', nullable: true })
   hourTrendDirection: string;
 
