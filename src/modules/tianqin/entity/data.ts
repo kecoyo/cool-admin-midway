@@ -19,6 +19,9 @@ export class TianqinDataEntity extends BaseEntity {
   @Column({ comment: '备注', length: 1000, nullable: true })
   remark: string;
 
+  @Column({ comment: '行情最新时间', nullable: true })
+  marketTime: string;
+
   @Column({ comment: '主力合约代码', nullable: true })
   mainSymbol: string;
 
@@ -78,6 +81,9 @@ export class TianqinDataEntity extends BaseEntity {
 
   @Column({ comment: '日RSI值', type: 'decimal', precision: 10, scale: 2, nullable: true })
   dayRsiValue: number;
+
+  @Column({ comment: '日RSI穿越50（up/down）', nullable: true })
+  dayRsiCross: string;
 
   @Column({ comment: '小时趋势方向', nullable: true })
   hourTrendDirection: string;
