@@ -19,6 +19,9 @@ export class TianqinDataEntity extends BaseEntity {
   @Column({ comment: '备注', length: 1000, nullable: true })
   remark: string;
 
+  @Column({ comment: '是否关注（0/1）', default: 0, nullable: true })
+  isFollow: number;
+
   @Column({ comment: '行情最新时间', nullable: true })
   marketTime: string;
 
@@ -93,4 +96,7 @@ export class TianqinDataEntity extends BaseEntity {
 
   @Column({ comment: '交易设置', type: 'text', nullable: true })
   tradeSettings: string;
+
+  @Column({ comment: '交易建议', type: 'text', nullable: true })
+  tradeAdvice: string;
 }

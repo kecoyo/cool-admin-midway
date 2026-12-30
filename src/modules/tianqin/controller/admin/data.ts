@@ -14,6 +14,7 @@ import axios from 'axios';
   service: TianqinDataService,
   pageQueryOp: {
     fieldEq: [
+      'isFollow',
       'weekTrendDirection',
       'weekTrendState',
       'dayTrendDirection',
