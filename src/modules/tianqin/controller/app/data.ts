@@ -17,4 +17,13 @@ import { TianqinDataService } from '../../service/data';
 export class AppTianqinDataController extends BaseController {
   @Inject()
   tianqinDataService: TianqinDataService;
+
+  /**
+   * 其他接口
+   */
+  @CoolTag(TagTypes.IGNORE_TOKEN)
+  @Get('/')
+  async other() {
+    return this.ok('hello, cool-admin!!!');
+  }
 }

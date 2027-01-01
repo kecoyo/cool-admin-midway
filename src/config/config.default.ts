@@ -14,6 +14,10 @@ export default {
   koa: {
     port: availablePort(8001),
   },
+  cors: {
+    origin: '*',
+    allowMethods: 'GET,HEAD,PUT,POST,DELETE,PATCH,OPTIONS',
+  },
   // 开启异步上下文管理
   asyncContextManager: {
     enable: true,
